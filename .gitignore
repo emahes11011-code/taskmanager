@@ -1,0 +1,9 @@
+# Binarios
+*.exe
+*.exe~
+
+# Variables de entorno
+.env
+
+# Dependencias descargadas
+vendor/
